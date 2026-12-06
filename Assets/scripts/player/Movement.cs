@@ -30,6 +30,11 @@ public class PlayerController : MonoBehaviour
 
     void Update()
     {
+        if (animator.GetBool("attacking"))
+        {
+            moving = 0;
+            return;
+        }
         h = Input.GetAxisRaw("Horizontal");
         v = Input.GetAxisRaw("Vertical");
         attacking = Input.GetKeyDown(KeyCode.Q) || Input.GetKeyDown(KeyCode.E);

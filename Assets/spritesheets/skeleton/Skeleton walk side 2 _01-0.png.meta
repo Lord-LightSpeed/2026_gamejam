@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: 1bbb96ba3d12f0375b61c895eedb0051
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1874930264750934585
+    second: Skeleton walk side 2 _01-0_0
+  - first:
+      213: 1304717947708745630
+    second: Skeleton walk side 2 _01-0_1
+  - first:
+      213: -8999580385001713987
+    second: Skeleton walk side 2 _01-0_2
+  - first:
+      213: 1738894630546669822
+    second: Skeleton walk side 2 _01-0_3
+  - first:
+      213: -3597178807659432198
+    second: Skeleton walk side 2 _01-0_4
+  - first:
+      213: -7606252035544292050
+    second: Skeleton walk side 2 _01-0_5
+  - first:
+      213: 5646911379344727512
+    second: Skeleton walk side 2 _01-0_6
+  - first:
+      213: -6393118017723627308
+    second: Skeleton walk side 2 _01-0_7
+  - first:
+      213: -6880057713949689411
+    second: Skeleton walk side 2 _01-0_8
+  - first:
+      213: 2594697282354109877
+    second: Skeleton walk side 2 _01-0_9
+  - first:
+      213: -10761856426465724
+    second: Skeleton walk side 2 _01-0_10
+  - first:
+      213: -170430657883724669
+    second: Skeleton walk side 2 _01-0_11
+  - first:
+      213: -1312498620713256446
+    second: Skeleton walk side 2 _01-0_12
+  - first:
+      213: -2307755726810671603
+    second: Skeleton walk side 2 _01-0_13
+  - first:
+      213: -7175050095092790355
+    second: Skeleton walk side 2 _01-0_14
+  - first:
+      213: 2668851039103119156
+    second: Skeleton walk side 2 _01-0_15
+  - first:
+      213: -7016385502148578246
+    second: Skeleton walk side 2 _01-0_16
+  - first:
+      213: -692811510058129559
+    second: Skeleton walk side 2 _01-0_17
+  - first:
+      213: 7890021114836022090
+    second: Skeleton walk side 2 _01-0_18
+  - first:
+      213: -676498486774450754
+    second: Skeleton walk side 2 _01-0_19
+  - first:
+      213: 3703804661350783874
+    second: Skeleton walk side 2 _01-0_20
+  - first:
+      213: 5818389811315200192
+    second: Skeleton walk side 2 _01-0_21
+  - first:
+      213: -190558697465598053
+    second: Skeleton walk side 2 _01-0_22
+  - first:
+      213: 768248204577887183
+    second: Skeleton walk side 2 _01-0_23
+  - first:
+      213: -2623842656939519273
+    second: Skeleton walk side 2 _01-0_24
+  - first:
+      213: 633645869985888409
+    second: Skeleton walk side 2 _01-0_25
+  - first:
+      213: -9171510406674231057
+    second: Skeleton walk side 2 _01-0_26
+  - first:
+      213: -3951595521904133948
+    second: Skeleton walk side 2 _01-0_27
+  - first:
+      213: -1173852476271797482
+    second: Skeleton walk side 2 _01-0_28
+  - first:
+      213: 5582393407198740069
+    second: Skeleton walk side 2 _01-0_29
+  - first:
+      213: -7896423162559652547
+    second: Skeleton walk side 2 _01-0_30
+  - first:
+      213: 1642570755218286329
+    second: Skeleton walk side 2 _01-0_31
+  - first:
+      213: -3219637757285886777
+    second: Skeleton walk side 2 _01-0_32
+  - first:
+      213: -6313250934776753233
+    second: Skeleton walk side 2 _01-0_33
+  - first:
+      213: -8404301253970309625
+    second: Skeleton walk side 2 _01-0_34
+  - first:
+      213: -4265802342656960857
+    second: Skeleton walk side 2 _01-0_35
+  - first:
+      213: 6194874338832526548
+    second: Skeleton walk side 2 _01-0_36
+  - first:
+      213: -6207884099581813273
+    second: Skeleton walk side 2 _01-0_37
+  - first:
+      213: 619835510785375202
+    second: Skeleton walk side 2 _01-0_38
+  - first:
+      213: 5077576404537732690
+    second: Skeleton walk side 2 _01-0_39
+  - first:
+      213: 6334135022467511124
+    second: Skeleton walk side 2 _01-0_40
+  - first:
+      213: -649489717895012094
+    second: Skeleton walk side 2 _01-0_41
+  - first:
+      213: -7921039261499137140
+    second: Skeleton walk side 2 _01-0_42
+  - first:
+      213: 2869300448591622244
+    second: Skeleton walk side 2 _01-0_43
+  - first:
+      213: 8709636958010127588
+    second: Skeleton walk side 2 _01-0_44
+  - first:
+      213: 8194737070044063404
+    second: Skeleton walk side 2 _01-0_45
+  - first:
+      213: 6900592627654163630
+    second: Skeleton walk side 2 _01-0_46
+  - first:
+      213: 5105441512980395069
+    second: Skeleton walk side 2 _01-0_47
+  - first:
+      213: -8798999418397564475
+    second: Skeleton walk side 2 _01-0_48
+  - first:
+      213: -350791171256385332
+    second: Skeleton walk side 2 _01-0_49
+  - first:
+      213: -2106070818669749370
+    second: Skeleton walk side 2 _01-0_50
+  - first:
+      213: -4463551822466344437
+    second: Skeleton walk side 2 _01-0_51
+  - first:
+      213: 7506113987141485817
+    second: Skeleton walk side 2 _01-0_52
+  - first:
+      213: -596618213657032678
+    second: Skeleton walk side 2 _01-0_53
+  - first:
+      213: -489494438071168882
+    second: Skeleton walk side 2 _01-0_54
+  - first:
+      213: -1007779281734333783
+    second: Skeleton walk side 2 _01-0_55
+  - first:
+      213: 3049428448872392939
+    second: Skeleton walk side 2 _01-0_56
+  - first:
+      213: -2929095940850878827
+    second: Skeleton walk side 2 _01-0_57
+  - first:
+      213: 5359862609916427360
+    second: Skeleton walk side 2 _01-0_58
+  - first:
+      213: -1763442462013204535
+    second: Skeleton walk side 2 _01-0_59
+  - first:
+      213: 7161066137009010955
+    second: Skeleton walk side 2 _01-0_60
+  - first:
+      213: -3474791192678419013
+    second: Skeleton walk side 2 _01-0_61
+  - first:
+      213: 3906011261687859975
+    second: Skeleton walk side 2 _01-0_62
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1080
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Skeleton walk side 2 _01-0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93acb195427150a10800000000000000
+      internalID: 1874930264750934585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton walk side 2 _01-0_1
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e97a14d8f0a4b1210800000000000000
+      internalID: 1304717947708745630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton walk side 2 _01-0_2
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe466852511b1380800000000000000
+      internalID: -8999580385001713987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton walk side 2 _01-0_3
+      rect:
+        serializedVersion: 2
+        x: 3240
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef08193147bc12810800000000000000
+      internalID: 1738894630546669822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton walk side 2 _01-0_4
+      rect:
+        serializedVersion: 2
+        x: 4320
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af675efdee0441ec0800000000000000
+      internalID: -3597178807659432198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton walk side 2 _01-0_5
+      rect:
+        serializedVersion: 2
+        x: 5400
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e256a45c21a217690800000000000000
+      internalID: -7606252035544292050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton walk side 2 _01-0_6
+      rect:
+        serializedVersion: 2
+        x: 6480
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd14fb1bfbdd5e40800000000000000
+      internalID: 5646911379344727512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton walk side 2 _01-0_7
+      rect:
+        serializedVersion: 2
+        x: 7560
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d80f6af8051747a0800000000000000
+      internalID: -6393118017723627308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 15ff2654c637580adadd18767a9419b1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":1.0},"gridSpriteSize":{"x":1080.0,"y":1080.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Skeleton walk side 2 _01-0_0: 1874930264750934585
+      Skeleton walk side 2 _01-0_1: 1304717947708745630
+      Skeleton walk side 2 _01-0_2: -8999580385001713987
+      Skeleton walk side 2 _01-0_3: 1738894630546669822
+      Skeleton walk side 2 _01-0_4: -3597178807659432198
+      Skeleton walk side 2 _01-0_5: -7606252035544292050
+      Skeleton walk side 2 _01-0_6: 5646911379344727512
+      Skeleton walk side 2 _01-0_7: -6393118017723627308
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

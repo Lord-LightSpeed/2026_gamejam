@@ -1,0 +1,819 @@
+fileFormatVersion: 2
+guid: 7cdc38e23b96e73e39439ec555d19464
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6695062591522668552
+    second: Skeleton walk back _01-0_0
+  - first:
+      213: -5695676422579471589
+    second: Skeleton walk back _01-0_1
+  - first:
+      213: 3952273347094115851
+    second: Skeleton walk back _01-0_2
+  - first:
+      213: -8463227704742450925
+    second: Skeleton walk back _01-0_3
+  - first:
+      213: -3812946266785122567
+    second: Skeleton walk back _01-0_4
+  - first:
+      213: 873296490069047855
+    second: Skeleton walk back _01-0_5
+  - first:
+      213: 5879077908341165843
+    second: Skeleton walk back _01-0_6
+  - first:
+      213: -7909398920893948368
+    second: Skeleton walk back _01-0_7
+  - first:
+      213: 1096613009225532602
+    second: Skeleton walk back _01-0_8
+  - first:
+      213: -7747666256322675462
+    second: Skeleton walk back _01-0_9
+  - first:
+      213: -2801779063045717293
+    second: Skeleton walk back _01-0_10
+  - first:
+      213: -78837980541482669
+    second: Skeleton walk back _01-0_11
+  - first:
+      213: 2542620741259652397
+    second: Skeleton walk back _01-0_12
+  - first:
+      213: -7037779449751449178
+    second: Skeleton walk back _01-0_13
+  - first:
+      213: -1865757478922373072
+    second: Skeleton walk back _01-0_14
+  - first:
+      213: 8669227210847191874
+    second: Skeleton walk back _01-0_15
+  - first:
+      213: -7176321498596476951
+    second: Skeleton walk back _01-0_16
+  - first:
+      213: 5125537876410887820
+    second: Skeleton walk back _01-0_17
+  - first:
+      213: -8621765275539169754
+    second: Skeleton walk back _01-0_18
+  - first:
+      213: 2404621436232513974
+    second: Skeleton walk back _01-0_19
+  - first:
+      213: -1065725574625177121
+    second: Skeleton walk back _01-0_20
+  - first:
+      213: 2116089986206490990
+    second: Skeleton walk back _01-0_21
+  - first:
+      213: -3997539071670060699
+    second: Skeleton walk back _01-0_22
+  - first:
+      213: -767253107220961569
+    second: Skeleton walk back _01-0_23
+  - first:
+      213: -4163634024470911323
+    second: Skeleton walk back _01-0_24
+  - first:
+      213: 9110511326402633885
+    second: Skeleton walk back _01-0_25
+  - first:
+      213: -8500800632178318626
+    second: Skeleton walk back _01-0_26
+  - first:
+      213: -6209463881215380563
+    second: Skeleton walk back _01-0_27
+  - first:
+      213: -775103322389808027
+    second: Skeleton walk back _01-0_28
+  - first:
+      213: 6139024197422198552
+    second: Skeleton walk back _01-0_29
+  - first:
+      213: 6924530355401086275
+    second: Skeleton walk back _01-0_30
+  - first:
+      213: 5411062392866706248
+    second: Skeleton walk back _01-0_31
+  - first:
+      213: -6645016448621610683
+    second: Skeleton walk back _01-0_32
+  - first:
+      213: 356721829165329178
+    second: Skeleton walk back _01-0_33
+  - first:
+      213: -6750408449645384060
+    second: Skeleton walk back _01-0_34
+  - first:
+      213: 4504944311361351499
+    second: Skeleton walk back _01-0_35
+  - first:
+      213: 5050660500308734693
+    second: Skeleton walk back _01-0_36
+  - first:
+      213: 7219199782184887375
+    second: Skeleton walk back _01-0_37
+  - first:
+      213: -5463500032933839314
+    second: Skeleton walk back _01-0_38
+  - first:
+      213: -3045509617488243028
+    second: Skeleton walk back _01-0_39
+  - first:
+      213: -3500666404796536789
+    second: Skeleton walk back _01-0_40
+  - first:
+      213: 2282798498394023505
+    second: Skeleton walk back _01-0_41
+  - first:
+      213: 724920440822274248
+    second: Skeleton walk back _01-0_42
+  - first:
+      213: 5007447173068783511
+    second: Skeleton walk back _01-0_43
+  - first:
+      213: 6852008965069528080
+    second: Skeleton walk back _01-0_44
+  - first:
+      213: 2688861069468435884
+    second: Skeleton walk back _01-0_45
+  - first:
+      213: -6522144651982293446
+    second: Skeleton walk back _01-0_46
+  - first:
+      213: 5717268155766024092
+    second: Skeleton walk back _01-0_47
+  - first:
+      213: 596981744703002321
+    second: Skeleton walk back _01-0_48
+  - first:
+      213: 3666052845544967816
+    second: Skeleton walk back _01-0_49
+  - first:
+      213: -4603340709480605179
+    second: Skeleton walk back _01-0_50
+  - first:
+      213: 5431741652527070489
+    second: Skeleton walk back _01-0_51
+  - first:
+      213: -7566554673225547187
+    second: Skeleton walk back _01-0_52
+  - first:
+      213: 6595302326027791073
+    second: Skeleton walk back _01-0_53
+  - first:
+      213: -3697186993340532583
+    second: Skeleton walk back _01-0_54
+  - first:
+      213: -5618200589777844976
+    second: Skeleton walk back _01-0_55
+  - first:
+      213: 1847796568040975718
+    second: Skeleton walk back _01-0_56
+  - first:
+      213: 1923125312253266705
+    second: Skeleton walk back _01-0_57
+  - first:
+      213: -5510430652445336593
+    second: Skeleton walk back _01-0_58
+  - first:
+      213: -3319957170161076154
+    second: Skeleton walk back _01-0_59
+  - first:
+      213: -6275951962913273245
+    second: Skeleton walk back _01-0_60
+  - first:
+      213: -5439325710115230719
+    second: Skeleton walk back _01-0_61
+  - first:
+      213: 4595741696611531617
+    second: Skeleton walk back _01-0_62
+  - first:
+      213: 8536989886687223767
+    second: Skeleton walk back _01-0_63
+  - first:
+      213: 4685743462288446676
+    second: Skeleton walk back _01-0_64
+  - first:
+      213: -667962302504727776
+    second: Skeleton walk back _01-0_65
+  - first:
+      213: -4870499282832012134
+    second: Skeleton walk back _01-0_66
+  - first:
+      213: -6862883470977747305
+    second: Skeleton walk back _01-0_67
+  - first:
+      213: -5336921245939310468
+    second: Skeleton walk back _01-0_68
+  - first:
+      213: 5257733293934653714
+    second: Skeleton walk back _01-0_69
+  - first:
+      213: -4540615130850888663
+    second: Skeleton walk back _01-0_70
+  - first:
+      213: 180726686117054015
+    second: Skeleton walk back _01-0_71
+  - first:
+      213: 8449028503001771614
+    second: Skeleton walk back _01-0_72
+  - first:
+      213: -8914191969445175613
+    second: Skeleton walk back _01-0_73
+  - first:
+      213: -9140029207422167130
+    second: Skeleton walk back _01-0_74
+  - first:
+      213: -3020777076525466463
+    second: Skeleton walk back _01-0_75
+  - first:
+      213: -2220025155755346831
+    second: Skeleton walk back _01-0_76
+  - first:
+      213: 8045605589434748293
+    second: Skeleton walk back _01-0_77
+  - first:
+      213: -846491401031573952
+    second: Skeleton walk back _01-0_78
+  - first:
+      213: 3731305766982216104
+    second: Skeleton walk back _01-0_79
+  - first:
+      213: 2755852767849319782
+    second: Skeleton walk back _01-0_80
+  - first:
+      213: -1863665226964326885
+    second: Skeleton walk back _01-0_81
+  - first:
+      213: -4855517579913362057
+    second: Skeleton walk back _01-0_82
+  - first:
+      213: 4331709672348627053
+    second: Skeleton walk back _01-0_83
+  - first:
+      213: 3600443693514437863
+    second: Skeleton walk back _01-0_84
+  - first:
+      213: -594561680148317097
+    second: Skeleton walk back _01-0_85
+  - first:
+      213: -1633673269539015348
+    second: Skeleton walk back _01-0_86
+  - first:
+      213: 1902747605313145796
+    second: Skeleton walk back _01-0_87
+  - first:
+      213: 703028165999101636
+    second: Skeleton walk back _01-0_88
+  - first:
+      213: 5433431106075122910
+    second: Skeleton walk back _01-0_89
+  - first:
+      213: 8566762481621441753
+    second: Skeleton walk back _01-0_90
+  - first:
+      213: 7704980438434827679
+    second: Skeleton walk back _01-0_91
+  - first:
+      213: 6548105535744464083
+    second: Skeleton walk back _01-0_92
+  - first:
+      213: 3957228360452028239
+    second: Skeleton walk back _01-0_93
+  - first:
+      213: 4941408584797564852
+    second: Skeleton walk back _01-0_94
+  - first:
+      213: 2075887951499569084
+    second: Skeleton walk back _01-0_95
+  - first:
+      213: -3829117945914989213
+    second: Skeleton walk back _01-0_96
+  - first:
+      213: 1817008264627048484
+    second: Skeleton walk back _01-0_97
+  - first:
+      213: -6012030307528295732
+    second: Skeleton walk back _01-0_98
+  - first:
+      213: 7011224282056947036
+    second: Skeleton walk back _01-0_99
+  - first:
+      213: 447812847109586434
+    second: Skeleton walk back _01-0_100
+  - first:
+      213: 4684805962326343246
+    second: Skeleton walk back _01-0_101
+  - first:
+      213: -7622458829821631377
+    second: Skeleton walk back _01-0_102
+  - first:
+      213: -1374916723343123592
+    second: Skeleton walk back _01-0_103
+  - first:
+      213: -8555640681020306023
+    second: Skeleton walk back _01-0_104
+  - first:
+      213: 6013050443413646256
+    second: Skeleton walk back _01-0_105
+  - first:
+      213: -4500188676585436279
+    second: Skeleton walk back _01-0_106
+  - first:
+      213: 1522482616869686075
+    second: Skeleton walk back _01-0_107
+  - first:
+      213: 2601675991633625677
+    second: Skeleton walk back _01-0_108
+  - first:
+      213: 2700357574935992872
+    second: Skeleton walk back _01-0_109
+  - first:
+      213: -5467711350384022936
+    second: Skeleton walk back _01-0_110
+  - first:
+      213: -5397128607128750715
+    second: Skeleton walk back _01-0_111
+  - first:
+      213: 1966295221985168893
+    second: Skeleton walk back _01-0_112
+  - first:
+      213: 3896767143548372366
+    second: Skeleton walk back _01-0_113
+  - first:
+      213: -6502377184148662245
+    second: Skeleton walk back _01-0_114
+  - first:
+      213: 5299114844856759076
+    second: Skeleton walk back _01-0_115
+  - first:
+      213: -8418186823966394141
+    second: Skeleton walk back _01-0_116
+  - first:
+      213: 3739151621493518427
+    second: Skeleton walk back _01-0_117
+  - first:
+      213: -6641113817178078123
+    second: Skeleton walk back _01-0_118
+  - first:
+      213: -5514734202852821671
+    second: Skeleton walk back _01-0_119
+  - first:
+      213: 4092381885046094818
+    second: Skeleton walk back _01-0_120
+  - first:
+      213: 7015541348468879009
+    second: Skeleton walk back _01-0_121
+  - first:
+      213: -4102895930491485568
+    second: Skeleton walk back _01-0_122
+  - first:
+      213: 3216964708584077962
+    second: Skeleton walk back _01-0_123
+  - first:
+      213: 2680336951477029978
+    second: Skeleton walk back _01-0_124
+  - first:
+      213: -8394287748873121476
+    second: Skeleton walk back _01-0_125
+  - first:
+      213: 264214691707543336
+    second: Skeleton walk back _01-0_126
+  - first:
+      213: 2049700102908150017
+    second: Skeleton walk back _01-0_127
+  - first:
+      213: 2806357912474644484
+    second: Skeleton walk back _01-0_128
+  - first:
+      213: 8193763177663060543
+    second: Skeleton walk back _01-0_129
+  - first:
+      213: 116620863611479173
+    second: Skeleton walk back _01-0_130
+  - first:
+      213: -5233054208865204358
+    second: Skeleton walk back _01-0_131
+  - first:
+      213: -1375050777722247463
+    second: Skeleton walk back _01-0_132
+  - first:
+      213: -107913055237433584
+    second: Skeleton walk back _01-0_133
+  - first:
+      213: 3040828287855773149
+    second: Skeleton walk back _01-0_134
+  - first:
+      213: 4985176986384420782
+    second: Skeleton walk back _01-0_135
+  - first:
+      213: -983338150591713407
+    second: Skeleton walk back _01-0_136
+  - first:
+      213: 5759159377984256109
+    second: Skeleton walk back _01-0_137
+  - first:
+      213: 2890584040737362243
+    second: Skeleton walk back _01-0_138
+  - first:
+      213: -2154794783731155176
+    second: Skeleton walk back _01-0_139
+  - first:
+      213: -386856753757649174
+    second: Skeleton walk back _01-0_140
+  - first:
+      213: 7097087036882453016
+    second: Skeleton walk back _01-0_141
+  - first:
+      213: 6210822272864961612
+    second: Skeleton walk back _01-0_142
+  - first:
+      213: 3883923243777761464
+    second: Skeleton walk back _01-0_143
+  - first:
+      213: 3341787120264655262
+    second: Skeleton walk back _01-0_144
+  - first:
+      213: 2147092370994429330
+    second: Skeleton walk back _01-0_145
+  - first:
+      213: -224283303578523325
+    second: Skeleton walk back _01-0_146
+  - first:
+      213: 4289772853130289944
+    second: Skeleton walk back _01-0_147
+  - first:
+      213: 3861693068893083719
+    second: Skeleton walk back _01-0_148
+  - first:
+      213: 7280899483007193978
+    second: Skeleton walk back _01-0_149
+  - first:
+      213: 5775218628493284417
+    second: Skeleton walk back _01-0_150
+  - first:
+      213: -1447368065382148749
+    second: Skeleton walk back _01-0_151
+  - first:
+      213: -3760983554905446468
+    second: Skeleton walk back _01-0_152
+  - first:
+      213: 2045066714658572298
+    second: Skeleton walk back _01-0_153
+  - first:
+      213: -8963534251241571182
+    second: Skeleton walk back _01-0_154
+  - first:
+      213: 9015003430164128065
+    second: Skeleton walk back _01-0_155
+  - first:
+      213: -2914614478846421135
+    second: Skeleton walk back _01-0_156
+  - first:
+      213: 90753719517390929
+    second: Skeleton walk back _01-0_157
+  - first:
+      213: 319546944736544850
+    second: Skeleton walk back _01-0_158
+  - first:
+      213: -8283857600085044131
+    second: Skeleton walk back _01-0_159
+  - first:
+      213: -1959221989915204069
+    second: Skeleton walk back _01-0_160
+  - first:
+      213: -2969225104134816479
+    second: Skeleton walk back _01-0_161
+  - first:
+      213: -8921682758833349544
+    second: Skeleton walk back _01-0_162
+  - first:
+      213: -7231569129279213679
+    second: Skeleton walk back _01-0_163
+  - first:
+      213: -3914768333532673812
+    second: Skeleton walk back _01-0_164
+  - first:
+      213: 6038985104976450447
+    second: Skeleton walk back _01-0_165
+  - first:
+      213: 7059331401331492679
+    second: Skeleton walk back _01-0_166
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1080
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Skeleton walk back _01-0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fff8438b0c5613a0800000000000000
+      internalID: -6695062591522668552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton walk back _01-0_1
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b359c7874e4f0b0800000000000000
+      internalID: -5695676422579471589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton walk back _01-0_2
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06f9cc4bab49d630800000000000000
+      internalID: 3952273347094115851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton walk back _01-0_3
+      rect:
+        serializedVersion: 2
+        x: 3240
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 319e49d1e339c8a80800000000000000
+      internalID: -8463227704742450925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton walk back _01-0_4
+      rect:
+        serializedVersion: 2
+        x: 4320
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f6fe9c7291b51bc0800000000000000
+      internalID: -3812946266785122567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton walk back _01-0_5
+      rect:
+        serializedVersion: 2
+        x: 5400
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a3922e7829e1c00800000000000000
+      internalID: 873296490069047855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton walk back _01-0_6
+      rect:
+        serializedVersion: 2
+        x: 6480
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f858d753ea69150800000000000000
+      internalID: 5879077908341165843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton walk back _01-0_7
+      rect:
+        serializedVersion: 2
+        x: 7560
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03e1245569b2c3290800000000000000
+      internalID: -7909398920893948368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 46211a235be62869781dbe20c46b9898
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":1.0},"gridSpriteSize":{"x":1080.0,"y":1080.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Skeleton walk back _01-0_0: -6695062591522668552
+      Skeleton walk back _01-0_1: -5695676422579471589
+      Skeleton walk back _01-0_2: 3952273347094115851
+      Skeleton walk back _01-0_3: -8463227704742450925
+      Skeleton walk back _01-0_4: -3812946266785122567
+      Skeleton walk back _01-0_5: 873296490069047855
+      Skeleton walk back _01-0_6: 5879077908341165843
+      Skeleton walk back _01-0_7: -7909398920893948368
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

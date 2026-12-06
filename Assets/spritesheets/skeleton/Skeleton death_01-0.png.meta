@@ -1,0 +1,561 @@
+fileFormatVersion: 2
+guid: ecde5afd53939f406a955e5934088bed
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 275266067238839538
+    second: Skeleton death_01-0_0
+  - first:
+      213: -1640642364175132457
+    second: Skeleton death_01-0_1
+  - first:
+      213: 5559591746711642506
+    second: Skeleton death_01-0_2
+  - first:
+      213: -2546259524037796549
+    second: Skeleton death_01-0_3
+  - first:
+      213: 7060462556113185933
+    second: Skeleton death_01-0_4
+  - first:
+      213: 9087750786032635710
+    second: Skeleton death_01-0_5
+  - first:
+      213: -5614608856218338732
+    second: Skeleton death_01-0_6
+  - first:
+      213: -7267213803980637268
+    second: Skeleton death_01-0_7
+  - first:
+      213: 8756683186277608847
+    second: Skeleton death_01-0_8
+  - first:
+      213: 3103056770709672547
+    second: Skeleton death_01-0_9
+  - first:
+      213: 2453562964477048659
+    second: Skeleton death_01-0_10
+  - first:
+      213: -2473055441736149768
+    second: Skeleton death_01-0_11
+  - first:
+      213: -6877192338183937164
+    second: Skeleton death_01-0_12
+  - first:
+      213: -944999813031251072
+    second: Skeleton death_01-0_13
+  - first:
+      213: 8696922778319318236
+    second: Skeleton death_01-0_14
+  - first:
+      213: -4692220279137500027
+    second: Skeleton death_01-0_15
+  - first:
+      213: 1682234285028844237
+    second: Skeleton death_01-0_16
+  - first:
+      213: 6762746402021580328
+    second: Skeleton death_01-0_17
+  - first:
+      213: 3669563877416518596
+    second: Skeleton death_01-0_18
+  - first:
+      213: -7324094735618446121
+    second: Skeleton death_01-0_19
+  - first:
+      213: -2018143857729080031
+    second: Skeleton death_01-0_20
+  - first:
+      213: -5136805924380937128
+    second: Skeleton death_01-0_21
+  - first:
+      213: 4582936319776064848
+    second: Skeleton death_01-0_22
+  - first:
+      213: -3076739595563473292
+    second: Skeleton death_01-0_23
+  - first:
+      213: -7475382516122348730
+    second: Skeleton death_01-0_24
+  - first:
+      213: 8010582048908726153
+    second: Skeleton death_01-0_25
+  - first:
+      213: -5989806118061716695
+    second: Skeleton death_01-0_26
+  - first:
+      213: 7100371266915035953
+    second: Skeleton death_01-0_27
+  - first:
+      213: -844610749221672164
+    second: Skeleton death_01-0_28
+  - first:
+      213: 217786606839690052
+    second: Skeleton death_01-0_29
+  - first:
+      213: -8428744943022654845
+    second: Skeleton death_01-0_30
+  - first:
+      213: 7325240207150663300
+    second: Skeleton death_01-0_31
+  - first:
+      213: -7035773470192358865
+    second: Skeleton death_01-0_32
+  - first:
+      213: 8403698640534697075
+    second: Skeleton death_01-0_33
+  - first:
+      213: -1868421406622677233
+    second: Skeleton death_01-0_34
+  - first:
+      213: -844125522811630439
+    second: Skeleton death_01-0_35
+  - first:
+      213: -3868836032960414547
+    second: Skeleton death_01-0_36
+  - first:
+      213: 6717015497898512470
+    second: Skeleton death_01-0_37
+  - first:
+      213: 518870425801526185
+    second: Skeleton death_01-0_38
+  - first:
+      213: 4491441903165733644
+    second: Skeleton death_01-0_39
+  - first:
+      213: 313059701153696119
+    second: Skeleton death_01-0_40
+  - first:
+      213: -4984323006842678463
+    second: Skeleton death_01-0_41
+  - first:
+      213: -7226291109422512849
+    second: Skeleton death_01-0_42
+  - first:
+      213: -7283297786998681417
+    second: Skeleton death_01-0_43
+  - first:
+      213: 3577625464468892761
+    second: Skeleton death_01-0_44
+  - first:
+      213: 3243966850473174545
+    second: Skeleton death_01-0_45
+  - first:
+      213: -6630382836688429864
+    second: Skeleton death_01-0_46
+  - first:
+      213: 9052570411377803798
+    second: Skeleton death_01-0_47
+  - first:
+      213: 1038347290961938466
+    second: Skeleton death_01-0_48
+  - first:
+      213: 4864070840976035300
+    second: Skeleton death_01-0_49
+  - first:
+      213: 3798731386963875105
+    second: Skeleton death_01-0_50
+  - first:
+      213: -4777345401043262839
+    second: Skeleton death_01-0_51
+  - first:
+      213: -8292949218567738758
+    second: Skeleton death_01-0_52
+  - first:
+      213: 4399469762305865188
+    second: Skeleton death_01-0_53
+  - first:
+      213: -6884653002492114691
+    second: Skeleton death_01-0_54
+  - first:
+      213: -2203740123943717809
+    second: Skeleton death_01-0_55
+  - first:
+      213: 1201098687631909686
+    second: Skeleton death_01-0_56
+  - first:
+      213: -6763859792828990998
+    second: Skeleton death_01-0_57
+  - first:
+      213: 8574239593558279826
+    second: Skeleton death_01-0_58
+  - first:
+      213: -3930074152785884541
+    second: Skeleton death_01-0_59
+  - first:
+      213: -7544441383613864344
+    second: Skeleton death_01-0_60
+  - first:
+      213: 6216818264605684936
+    second: Skeleton death_01-0_61
+  - first:
+      213: 2209576637346360020
+    second: Skeleton death_01-0_62
+  - first:
+      213: -1054903566407765811
+    second: Skeleton death_01-0_63
+  - first:
+      213: -8217357381540971591
+    second: Skeleton death_01-0_64
+  - first:
+      213: 3528112458863766049
+    second: Skeleton death_01-0_65
+  - first:
+      213: -7901941787170289828
+    second: Skeleton death_01-0_66
+  - first:
+      213: 5667728420894289936
+    second: Skeleton death_01-0_67
+  - first:
+      213: 8755688555442820301
+    second: Skeleton death_01-0_68
+  - first:
+      213: 7552180998114257873
+    second: Skeleton death_01-0_69
+  - first:
+      213: -4962154644054561758
+    second: Skeleton death_01-0_70
+  - first:
+      213: 7149683020221965028
+    second: Skeleton death_01-0_71
+  - first:
+      213: 7193743019702638387
+    second: Skeleton death_01-0_72
+  - first:
+      213: 5083807176613405378
+    second: Skeleton death_01-0_73
+  - first:
+      213: 5709084590633166550
+    second: Skeleton death_01-0_74
+  - first:
+      213: -2033347644241478053
+    second: Skeleton death_01-0_75
+  - first:
+      213: -8643056855938252806
+    second: Skeleton death_01-0_76
+  - first:
+      213: 6160621176961142665
+    second: Skeleton death_01-0_77
+  - first:
+      213: -3335027741073161817
+    second: Skeleton death_01-0_78
+  - first:
+      213: -2526520758836175235
+    second: Skeleton death_01-0_79
+  - first:
+      213: 3176930887574234511
+    second: Skeleton death_01-0_80
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1080
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Skeleton death_01-0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f46d7c9701f1d300800000000000000
+      internalID: 275266067238839538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton death_01-0_1
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d852e756744b39e0800000000000000
+      internalID: -1640642364175132457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton death_01-0_2
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a81e0f6dc33a72d40800000000000000
+      internalID: 5559591746711642506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton death_01-0_3
+      rect:
+        serializedVersion: 2
+        x: 3240
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3d95cb147ed9acd0800000000000000
+      internalID: -2546259524037796549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton death_01-0_4
+      rect:
+        serializedVersion: 2
+        x: 4320
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ca21f694dcbf160800000000000000
+      internalID: 7060462556113185933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton death_01-0_5
+      rect:
+        serializedVersion: 2
+        x: 5400
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f80c0e03d2e1e70800000000000000
+      internalID: 9087750786032635710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton death_01-0_6
+      rect:
+        serializedVersion: 2
+        x: 6480
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45af7542ef6e412b0800000000000000
+      internalID: -5614608856218338732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton death_01-0_7
+      rect:
+        serializedVersion: 2
+        x: 7560
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab3be27c8ba52b90800000000000000
+      internalID: -7267213803980637268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 31bf7171f328b9c1286d576b3056cca8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":1.0},"gridSpriteSize":{"x":1080.0,"y":1080.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Skeleton death_01-0_0: 275266067238839538
+      Skeleton death_01-0_1: -1640642364175132457
+      Skeleton death_01-0_2: 5559591746711642506
+      Skeleton death_01-0_3: -2546259524037796549
+      Skeleton death_01-0_4: 7060462556113185933
+      Skeleton death_01-0_5: 9087750786032635710
+      Skeleton death_01-0_6: -5614608856218338732
+      Skeleton death_01-0_7: -7267213803980637268
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

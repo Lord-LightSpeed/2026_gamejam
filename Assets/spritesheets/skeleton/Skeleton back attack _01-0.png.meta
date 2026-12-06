@@ -1,0 +1,744 @@
+fileFormatVersion: 2
+guid: acf426157407500f1a5e2a6848dfafc9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2719718476948672396
+    second: Skeleton back attack _01-0_0
+  - first:
+      213: 1359307668791129579
+    second: Skeleton back attack _01-0_1
+  - first:
+      213: 8561322773184271977
+    second: Skeleton back attack _01-0_2
+  - first:
+      213: 4690425157395668189
+    second: Skeleton back attack _01-0_3
+  - first:
+      213: -1802525200219006625
+    second: Skeleton back attack _01-0_4
+  - first:
+      213: -3434242626021373669
+    second: Skeleton back attack _01-0_5
+  - first:
+      213: 7568389756465579565
+    second: Skeleton back attack _01-0_6
+  - first:
+      213: 3518971115358801510
+    second: Skeleton back attack _01-0_7
+  - first:
+      213: -7870689590047590663
+    second: Skeleton back attack _01-0_8
+  - first:
+      213: 4105366021009424843
+    second: Skeleton back attack _01-0_9
+  - first:
+      213: -2373598712904166455
+    second: Skeleton back attack _01-0_10
+  - first:
+      213: 8822877930575339754
+    second: Skeleton back attack _01-0_11
+  - first:
+      213: -5498269008467961580
+    second: Skeleton back attack _01-0_12
+  - first:
+      213: 2860895257733713945
+    second: Skeleton back attack _01-0_13
+  - first:
+      213: -6389427664439338826
+    second: Skeleton back attack _01-0_14
+  - first:
+      213: 4169282436058761095
+    second: Skeleton back attack _01-0_15
+  - first:
+      213: -3347864138959412593
+    second: Skeleton back attack _01-0_16
+  - first:
+      213: -6248930639970737966
+    second: Skeleton back attack _01-0_17
+  - first:
+      213: 6701091472369080916
+    second: Skeleton back attack _01-0_18
+  - first:
+      213: -374780055274832350
+    second: Skeleton back attack _01-0_19
+  - first:
+      213: 3455345886533869520
+    second: Skeleton back attack _01-0_20
+  - first:
+      213: 1421981273990312486
+    second: Skeleton back attack _01-0_21
+  - first:
+      213: -8168193958635128269
+    second: Skeleton back attack _01-0_22
+  - first:
+      213: 45968402973218754
+    second: Skeleton back attack _01-0_23
+  - first:
+      213: -1044511092458983824
+    second: Skeleton back attack _01-0_24
+  - first:
+      213: -6385996610775363537
+    second: Skeleton back attack _01-0_25
+  - first:
+      213: 8040618928303510106
+    second: Skeleton back attack _01-0_26
+  - first:
+      213: -1238217286276423860
+    second: Skeleton back attack _01-0_27
+  - first:
+      213: 7002390144185015033
+    second: Skeleton back attack _01-0_28
+  - first:
+      213: 3635457151779838292
+    second: Skeleton back attack _01-0_29
+  - first:
+      213: -397394641585777492
+    second: Skeleton back attack _01-0_30
+  - first:
+      213: -4754006305138616514
+    second: Skeleton back attack _01-0_31
+  - first:
+      213: 7251571023486352627
+    second: Skeleton back attack _01-0_32
+  - first:
+      213: 4774517728734630647
+    second: Skeleton back attack _01-0_33
+  - first:
+      213: 7615192518590632682
+    second: Skeleton back attack _01-0_34
+  - first:
+      213: 2185582013278594519
+    second: Skeleton back attack _01-0_35
+  - first:
+      213: -4856792377861397359
+    second: Skeleton back attack _01-0_36
+  - first:
+      213: 2279197441451467291
+    second: Skeleton back attack _01-0_37
+  - first:
+      213: -5846579788261397680
+    second: Skeleton back attack _01-0_38
+  - first:
+      213: -3902104600988314476
+    second: Skeleton back attack _01-0_39
+  - first:
+      213: -3430299377309439545
+    second: Skeleton back attack _01-0_40
+  - first:
+      213: -6450938169289665263
+    second: Skeleton back attack _01-0_41
+  - first:
+      213: 8191889016393078142
+    second: Skeleton back attack _01-0_42
+  - first:
+      213: -5425806589542836543
+    second: Skeleton back attack _01-0_43
+  - first:
+      213: -6224132098355719234
+    second: Skeleton back attack _01-0_44
+  - first:
+      213: 4253868212215733059
+    second: Skeleton back attack _01-0_45
+  - first:
+      213: -4391172415806741957
+    second: Skeleton back attack _01-0_46
+  - first:
+      213: 7450930755638222595
+    second: Skeleton back attack _01-0_47
+  - first:
+      213: 8159887826168218145
+    second: Skeleton back attack _01-0_48
+  - first:
+      213: -3731170551175366388
+    second: Skeleton back attack _01-0_49
+  - first:
+      213: -420184014819046368
+    second: Skeleton back attack _01-0_50
+  - first:
+      213: 3179406616816813469
+    second: Skeleton back attack _01-0_51
+  - first:
+      213: -6836724891322071971
+    second: Skeleton back attack _01-0_52
+  - first:
+      213: 2791249565641521008
+    second: Skeleton back attack _01-0_53
+  - first:
+      213: 4752388103012815073
+    second: Skeleton back attack _01-0_54
+  - first:
+      213: -6212503634383105368
+    second: Skeleton back attack _01-0_55
+  - first:
+      213: -3260066440508015165
+    second: Skeleton back attack _01-0_56
+  - first:
+      213: 6982018063725773740
+    second: Skeleton back attack _01-0_57
+  - first:
+      213: 807638536940503092
+    second: Skeleton back attack _01-0_58
+  - first:
+      213: -7683368431949975586
+    second: Skeleton back attack _01-0_59
+  - first:
+      213: -8277803833926612390
+    second: Skeleton back attack _01-0_60
+  - first:
+      213: -3331631827060221528
+    second: Skeleton back attack _01-0_61
+  - first:
+      213: -8581647598606591407
+    second: Skeleton back attack _01-0_62
+  - first:
+      213: -3246205793092629007
+    second: Skeleton back attack _01-0_63
+  - first:
+      213: 6621798141386532032
+    second: Skeleton back attack _01-0_64
+  - first:
+      213: -8453462627933296786
+    second: Skeleton back attack _01-0_65
+  - first:
+      213: 1289938205766809538
+    second: Skeleton back attack _01-0_66
+  - first:
+      213: 1838129570818513080
+    second: Skeleton back attack _01-0_67
+  - first:
+      213: -2755475720906758061
+    second: Skeleton back attack _01-0_68
+  - first:
+      213: -4626670563985276949
+    second: Skeleton back attack _01-0_69
+  - first:
+      213: -6767983556816729279
+    second: Skeleton back attack _01-0_70
+  - first:
+      213: -6587266771488862844
+    second: Skeleton back attack _01-0_71
+  - first:
+      213: -9044047514750185466
+    second: Skeleton back attack _01-0_72
+  - first:
+      213: -8143814929592734711
+    second: Skeleton back attack _01-0_73
+  - first:
+      213: -5603587801607018025
+    second: Skeleton back attack _01-0_74
+  - first:
+      213: -5146464570450823010
+    second: Skeleton back attack _01-0_75
+  - first:
+      213: -6065168071590549789
+    second: Skeleton back attack _01-0_76
+  - first:
+      213: -8432146435682692861
+    second: Skeleton back attack _01-0_77
+  - first:
+      213: -4361954720245818089
+    second: Skeleton back attack _01-0_78
+  - first:
+      213: -4476501020699599135
+    second: Skeleton back attack _01-0_79
+  - first:
+      213: -6572965731340387127
+    second: Skeleton back attack _01-0_80
+  - first:
+      213: 431117143033318577
+    second: Skeleton back attack _01-0_81
+  - first:
+      213: -4461052724701753375
+    second: Skeleton back attack _01-0_82
+  - first:
+      213: 4431531834811972588
+    second: Skeleton back attack _01-0_83
+  - first:
+      213: -1020830106239937100
+    second: Skeleton back attack _01-0_84
+  - first:
+      213: -914922625603187642
+    second: Skeleton back attack _01-0_85
+  - first:
+      213: -264569759324505565
+    second: Skeleton back attack _01-0_86
+  - first:
+      213: -5239600675685444974
+    second: Skeleton back attack _01-0_87
+  - first:
+      213: 7781541293577375247
+    second: Skeleton back attack _01-0_88
+  - first:
+      213: 3872116314996714198
+    second: Skeleton back attack _01-0_89
+  - first:
+      213: 1721534693045874552
+    second: Skeleton back attack _01-0_90
+  - first:
+      213: 6016868007824844266
+    second: Skeleton back attack _01-0_91
+  - first:
+      213: -3671267742394843420
+    second: Skeleton back attack _01-0_92
+  - first:
+      213: -1160305721627744818
+    second: Skeleton back attack _01-0_93
+  - first:
+      213: 1669056696141789600
+    second: Skeleton back attack _01-0_94
+  - first:
+      213: -8260916745857531072
+    second: Skeleton back attack _01-0_95
+  - first:
+      213: 4023671657830691364
+    second: Skeleton back attack _01-0_96
+  - first:
+      213: -9153932140773933204
+    second: Skeleton back attack _01-0_97
+  - first:
+      213: 5809797193609654228
+    second: Skeleton back attack _01-0_98
+  - first:
+      213: 1008095902529923562
+    second: Skeleton back attack _01-0_99
+  - first:
+      213: 4648152521169393246
+    second: Skeleton back attack _01-0_100
+  - first:
+      213: -8631692494452728548
+    second: Skeleton back attack _01-0_101
+  - first:
+      213: 2580606464301707704
+    second: Skeleton back attack _01-0_102
+  - first:
+      213: -1286507779008437540
+    second: Skeleton back attack _01-0_103
+  - first:
+      213: -3993395340338207953
+    second: Skeleton back attack _01-0_104
+  - first:
+      213: 4435327977840065172
+    second: Skeleton back attack _01-0_105
+  - first:
+      213: 1542695681911032444
+    second: Skeleton back attack _01-0_106
+  - first:
+      213: 5773222848661215122
+    second: Skeleton back attack _01-0_107
+  - first:
+      213: 4012597948720981009
+    second: Skeleton back attack _01-0_108
+  - first:
+      213: -8671396722296981833
+    second: Skeleton back attack _01-0_109
+  - first:
+      213: -5013400323724685798
+    second: Skeleton back attack _01-0_110
+  - first:
+      213: -2455443040374317675
+    second: Skeleton back attack _01-0_111
+  - first:
+      213: -3289674343306304483
+    second: Skeleton back attack _01-0_112
+  - first:
+      213: 2567364540022441569
+    second: Skeleton back attack _01-0_113
+  - first:
+      213: 469515226967649337
+    second: Skeleton back attack _01-0_114
+  - first:
+      213: -1789764505649302432
+    second: Skeleton back attack _01-0_115
+  - first:
+      213: -1297743659793321638
+    second: Skeleton back attack _01-0_116
+  - first:
+      213: -7864814887830634535
+    second: Skeleton back attack _01-0_117
+  - first:
+      213: 92462056703187402
+    second: Skeleton back attack _01-0_118
+  - first:
+      213: -6681317685285627488
+    second: Skeleton back attack _01-0_119
+  - first:
+      213: -6653568971306120891
+    second: Skeleton back attack _01-0_120
+  - first:
+      213: 1341197580490366180
+    second: Skeleton back attack _01-0_121
+  - first:
+      213: 4635178057704895380
+    second: Skeleton back attack _01-0_122
+  - first:
+      213: -1067887676074777738
+    second: Skeleton back attack _01-0_123
+  - first:
+      213: 4072520473703339615
+    second: Skeleton back attack _01-0_124
+  - first:
+      213: 524291657329306734
+    second: Skeleton back attack _01-0_125
+  - first:
+      213: 5592103815007654949
+    second: Skeleton back attack _01-0_126
+  - first:
+      213: 7029125370477225243
+    second: Skeleton back attack _01-0_127
+  - first:
+      213: -1332944984246385385
+    second: Skeleton back attack _01-0_128
+  - first:
+      213: 6915745320627405259
+    second: Skeleton back attack _01-0_129
+  - first:
+      213: -8749773330957900549
+    second: Skeleton back attack _01-0_130
+  - first:
+      213: 4699974487650814543
+    second: Skeleton back attack _01-0_131
+  - first:
+      213: -8422820535916337761
+    second: Skeleton back attack _01-0_132
+  - first:
+      213: -2802935893955998957
+    second: Skeleton back attack _01-0_133
+  - first:
+      213: -5398980702845620995
+    second: Skeleton back attack _01-0_134
+  - first:
+      213: -2464573604587838074
+    second: Skeleton back attack _01-0_135
+  - first:
+      213: -7829856927844698988
+    second: Skeleton back attack _01-0_136
+  - first:
+      213: 2461395279909378432
+    second: Skeleton back attack _01-0_137
+  - first:
+      213: 3471367117636707245
+    second: Skeleton back attack _01-0_138
+  - first:
+      213: 6226396808432818642
+    second: Skeleton back attack _01-0_139
+  - first:
+      213: 6477217308245348796
+    second: Skeleton back attack _01-0_140
+  - first:
+      213: -8743236546315562772
+    second: Skeleton back attack _01-0_141
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1080
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Skeleton back attack _01-0_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4707864747e914ad0800000000000000
+      internalID: -2719718476948672396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton back attack _01-0_1
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be572c27f1b3dd210800000000000000
+      internalID: 1359307668791129579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton back attack _01-0_2
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9665c1fc3bdefc670800000000000000
+      internalID: 8561322773184271977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton back attack _01-0_3
+      rect:
+        serializedVersion: 2
+        x: 3240
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddcdf1864dcb71140800000000000000
+      internalID: 4690425157395668189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton back attack _01-0_4
+      rect:
+        serializedVersion: 2
+        x: 4320
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f59914e61e42cf6e0800000000000000
+      internalID: -1802525200219006625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton back attack _01-0_5
+      rect:
+        serializedVersion: 2
+        x: 5400
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b19cd7be68e1750d0800000000000000
+      internalID: -3434242626021373669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton back attack _01-0_6
+      rect:
+        serializedVersion: 2
+        x: 6480
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2606db6262580960800000000000000
+      internalID: 7568389756465579565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton back attack _01-0_7
+      rect:
+        serializedVersion: 2
+        x: 7560
+        y: 0
+        width: 1080
+        height: 1080
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e42d9c595e5d030800000000000000
+      internalID: 3518971115358801510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f158a9a3f760274e48851c96719041be
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":1.0},"gridSpriteSize":{"x":1080.0,"y":1080.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Skeleton back attack _01-0_0: -2719718476948672396
+      Skeleton back attack _01-0_1: 1359307668791129579
+      Skeleton back attack _01-0_2: 8561322773184271977
+      Skeleton back attack _01-0_3: 4690425157395668189
+      Skeleton back attack _01-0_4: -1802525200219006625
+      Skeleton back attack _01-0_5: -3434242626021373669
+      Skeleton back attack _01-0_6: 7568389756465579565
+      Skeleton back attack _01-0_7: 3518971115358801510
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
