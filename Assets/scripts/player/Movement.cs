@@ -5,6 +5,7 @@ using UnityEngine;
 // [RequireComponent(typeof(Rigidbody2D))]
 public class PlayerController : MonoBehaviour
 {
+    public Animator animator;
     public Vector2 MovementSpeed = new Vector2(100.0f, 100.0f); // 2D Movement speed to have independant axis speed
     private Rigidbody2D rigidbody2D; // Local rigidbody variable to hold a reference to the attached Rigidbody2D component
     private Vector2 inputVector = new Vector2(0.0f, 0.0f);
@@ -13,6 +14,8 @@ public class PlayerController : MonoBehaviour
     private float h = 0;
     private float v = 0;
     private byte moving = 0;
+    private bool attacking = false;
+    private bool big_attack = false;
 
     void Awake()
     {
@@ -29,6 +32,9 @@ public class PlayerController : MonoBehaviour
     {
         h = Input.GetAxisRaw("Horizontal");
         v = Input.GetAxisRaw("Vertical");
+        attacking = Input.GetKeyDown(KeyCode.Q) || Input.GetKeyDown(KeyCode.E);
+        big_attack = Input.GetKeyDown(KeyCode.E);
+        // attacking = 
         // inputVector = new Vector2(h, v).normalized;
         facing = 4;
         if (oldfacing % 2 == 0)
@@ -83,6 +89,10 @@ public class PlayerController : MonoBehaviour
             moving = 1;
         }
         oldfacing = facing;
+        animator.SetInteger("moving", moving);
+        animator.SetInteger("facing", facing);
+        animator.SetBool("attacking", attacking);
+        animator.SetBool("big_attack", big_attack);
     }
 
     void FixedUpdate()
